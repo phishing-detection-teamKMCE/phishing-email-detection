@@ -139,5 +139,15 @@ data/           put the Kaggle CSV here (not tracked)
 ## Tech stack
 Python, PyTorch, Hugging Face Transformers, scikit-learn, Optuna, Gradio.
 
-## Author
-Gufran Anas, gufrananas23@gmail.com
+## Team
+Major project, Keshav Memorial College of Engineering, Department of CSE (AI & ML), III Year. Mentor: Paramesh.
+
+| S.No | Name | Roll No. |
+| --- | --- | --- |
+| 1 | Md Gufran Anas | 24P81A66B0 |
+| 2 | K. Koushik | 24P81A6692 |
+| 3 | N. Rithesh Reddy | 24P81A66B4 |
+| 4 | Md Mudassir Ahmed | 24P81A66B1 |
+| 5 | V. Rajdeep | 24P81A6663 |
+
+Contact: Gufran Anas, gufrananas23@gmail.com
