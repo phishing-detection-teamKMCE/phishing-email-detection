@@ -28,6 +28,8 @@ The final test set has 3,444 emails with no blanks, no duplicates and no overlap
 Click the badge, then Runtime -> Run all. It downloads the trained model from the GitHub release and prints a public link to the web demo. No setup or GPU is needed.
 
 ### Website
+Live: https://phishing-detection-teamkmce.github.io/phishing-email-detection/
+
 A notebook-style website lives in `docs/` (hosted free on GitHub Pages). It scores emails in the browser with the light TF-IDF model and highlights the words that pushed the verdict. Users can sign up, log in, keep a scan history in a database and back it up. Setup steps are in [WEBSITE_SETUP.md](WEBSITE_SETUP.md).
 
 ## Results (cleaned test set, 3,444 emails)
