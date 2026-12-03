@@ -28,3 +28,7 @@ create policy "scans_insert_own" on public.scans
 
 create policy "scans_delete_own" on public.scans
   for delete to authenticated using (auth.uid() = user_id);
+
+-- Newer Supabase projects do not auto-grant table access to logged-in users.
+grant usage on schema public to authenticated;
+grant select, insert, delete on public.scans to authenticated;

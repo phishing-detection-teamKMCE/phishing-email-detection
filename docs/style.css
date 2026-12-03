@@ -220,7 +220,9 @@ mark.good { background: linear-gradient(transparent 15%, rgba(40, 200, 110, var(
 .hcard .mini.good { border-color: #14703a; color: #14703a; } .hcard .mini.mid { border-color: #9a5f00; color: #9a5f00; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 14px; }
 .chip { font-family: var(--f-note); font-size: 1.35rem; font-weight: 700; color: #222; padding: 1px 14px; background: var(--sheet); border: 2.5px solid #222; border-radius: var(--rough); transform: rotate(var(--r, 0deg)); }
-.chip.on { background: var(--yellow); box-shadow: 3px 3px 0 #222; }
+.chip.on { background: var(--yellow); color: #222; box-shadow: 3px 3px 0 #222; }
+:root[data-theme="chalk"] .chip { color: var(--ink); border-color: var(--ink); }
+:root[data-theme="chalk"] .chip.on { color: #222; border-color: #222; }
 .bars { display: flex; align-items: flex-end; gap: 14px; height: 150px; margin: 6px 0 0; }
 .bar { width: 62px; border: 3px solid #222; border-radius: 10px 14px 2px 2px; transform-origin: bottom; animation: grow .8s both; text-align: center; font-family: var(--f-head); color: #222; padding-top: 4px; min-height: 34px; }
 
